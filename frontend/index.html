@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Resume Skill Analyzer</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+
+<div class="container">
+  <h1>🚀 Resume Skill Analyzer</h1>
+  <p class="subtitle">Check your interview readiness instantly</p>
+
+  <form id="form" class="card">
+    <label>Upload Resume (PDF)</label>
+    <input type="file" id="resume" required />
+
+    <label>Select Job Role</label>
+    <select id="job">
+      <option>Frontend Developer</option>
+      <option>Backend Developer</option>
+    </select>
+
+    <button type="submit">Analyze Resume</button>
+  </form>
+
+  <div id="result" class="card hidden">
+    <h2>Interview Readiness</h2>
+  <div class="circle-wrapper">
+  <svg class="progress-ring" width="140" height="140">
+    <circle
+      class="progress-ring__circle-bg"
+      cx="70"
+      cy="70"
+      r="60"
+    />
+    <circle
+      class="progress-ring__circle"
+      cx="70"
+      cy="70"
+      r="60"
+      id="circleProgress"
+    />
+  </svg>
+  <div class="circle-text" id="circleText">0%</div>
+</div>
+
+    <div class="progress-container">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+    <span id="percentageText"></span>
+
+    <div class="skills">
+      <div>
+        <h3>✅ Main Skills Matched</h3>
+        <ul id="matchedMain"></ul>
+      </div>
+
+      <div>
+        <h3>⚠️ Main Skills Missing</h3>
+        <ul id="missingMain"></ul>
+      </div>
+
+      <div>
+        <h3>➕ Optional Skills Matched</h3>
+        <ul id="matchedOptional"></ul>
+      </div>
+
+      <div>
+        <h3>📚 Optional Skills Missing</h3>
+        <ul id="missingOptional"></ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="result-grid">
+  <div class="card">
+    <!-- Interview Readiness content (unchanged) -->
+  </div>
+
+  <div class="card radar-card">
+    <h2>📊 Skill Radar</h2>
+    <canvas id="skillRadar"></canvas>
+  </div>
+</div>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>

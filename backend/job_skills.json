@@ -1,0 +1,30 @@
+{
+  "Frontend Developer": {
+    "main": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React"
+    ],
+    "optional": [
+      "Git",
+      "API",
+      "Responsive Design",
+      "DSA"
+    ]
+  },
+
+  "Backend Developer": {
+    "main": [
+      "Python",
+      "Flask",
+      "SQL"
+    ],
+    "optional": [
+      "API",
+      "Authentication",
+      "Git",
+      "DSA"
+    ]
+  }
+}
